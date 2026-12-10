@@ -36,7 +36,7 @@
     <td width="50%" valign="top">
       <h3><code>// WHAT I KNOW</code></h3>
       <ul>
-        <li><b>Languages:</b> Python, C/C++, TypeScript, SQL, Bash</li>
+        <li><b>Languages:</b> Python, C, TypeScript, SQL, Bash</li>
         <li><b>Systems & Infra:</b> Linux, Docker, Git, REST/SSE APIs, MCP</li>
         <li><b>AI & Agents:</b> LLM/VLM orchestration, structured outputs, tool execution, RAG & local memory architectures</li>
         <li><b>Product & UI:</b> Full-stack web & mobile prototyping, SQLite/PostgreSQL</li>
@@ -46,7 +46,7 @@
       <h3><code>// CURRENTLY LEARNING</code></h3>
       <ul>
         <li><b>Embodied AI & VLMs:</b> Vision-language-action pipelines, spatial reasoning, and physical simulation environments.</li>
-        <li><b>Low-Level Systems & Performance:</b> Deeper C/C++ memory management, Linux internals, and inference optimization.</li>
+        <li><b>Low-Level Systems & Performance:</b> Deeper C memory management, Linux internals, and inference optimization.</li>
         <li><b>Foundational Math:</b> Linear algebra, probability, and optimization for model training and evaluation.</li>
       </ul>
     </td>
