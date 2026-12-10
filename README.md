@@ -64,20 +64,7 @@
 * **Persistent Agent Memory Engine** — Local-first structured memory architecture that indexes conversations, tracks task state, and retrieves bounded, verifiable context across long-running agent sessions.
 * **Deterministic Agent Execution Harness** — Lightweight runtime wrapper that validates tool schemas, catches execution loops, and logs inspectable traces for multi-step LLM workflows.
 * **Embodied & VLM Action Sandbox** — Experimental pipeline connecting vision-language models to simulated environments to test perception-to-action reliability.
-
----
-
-### <code>// TELEMETRY & ACTIVITY</code>
-
-<div align="center">
-  <!-- Only include this snake line AFTER running the snake.yml GitHub Action -->
-  <img src="https://raw.githubusercontent.com/Afloat16/Afloat16/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
-  <br/><br/>
-
-  <!-- Reliable Streak & Activity Card -->
-  <img src="https://streak-stats.demolab.com?user=Afloat16&theme=dark&hide_border=true&background=050505&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
+  
 ---
 
 ### <code>// STATUS & CONTACT</code>
