@@ -70,10 +70,12 @@
 ### <code>// TELEMETRY & ACTIVITY</code>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <!-- Only include this snake line AFTER running the snake.yml GitHub Action -->
+  <img src="https://raw.githubusercontent.com/Afloat16/Afloat16/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
   <br/><br/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=050505&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&border_color=1e293b" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=050505&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b" />
+
+  <!-- Reliable Streak & Activity Card -->
+  <img src="https://streak-stats.demolab.com?user=Afloat16&theme=dark&hide_border=true&background=050505&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 ---
@@ -81,8 +83,7 @@
 ### <code>// STATUS & CONTACT</code>
 
 ```text
-role     :: AI Engineer
+role     :: Upcoming AI Engineer
 status   :: seeking LLM, VLM, and embodied AI roles / collaborations
-email    :: [your-email@domain.com]
-x        :: [@yourhandle]
-discord  :: [your_discord]
+email    :: naidenovhristo6@gmail.com
+discord  :: ici17
