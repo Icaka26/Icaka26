@@ -74,3 +74,4 @@ role     :: Upcoming AI Engineer
 status   :: seeking LLM, VLM, and embodied AI roles / collaborations
 email    :: naidenovhristo6@gmail.com
 discord  :: ici17
+<img width="1056" height="817" alt="image" src="https://github.com/user-attachments/assets/7ad4d887-234a-4a37-b137-b304c1929627" />
