@@ -1,11 +1,4 @@
-## Profile scan
 
-[![Animated ASCII profile scan](https://www.gitskins.com/api/section/portrait?username=Icaka26&theme=matrix&role=Full-Stack%20AI%20Engineer&status=Building%20%7C%20Learning%20%7C%20Shipping)](https://www.gitskins.com)
-
-<p align="center">
-  <sub>Every panel above is a single <code>&lt;img&gt;</code> tag — live GitHub data, rendered on request, animated with SMIL.<br/>
-  No workflows, no cron jobs, no committed assets.</sub>
-</p>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,50:0f172a,100:0284c7&height=190&section=header&text=ICAKA&fontSize=54&fontColor=f8fafc&fontAlignY=48&desc=17%20%2F%2F%20AI%20ENGINEER&descSize=15&descColor=38bdf8&descAlignY=72" width="100%" />
 
